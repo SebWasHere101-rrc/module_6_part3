@@ -1,0 +1,24 @@
+# Temporarily exclude CI/CD workflow
+.github/workflows/
+
+# Environment variables and credentials
+.env
+.env.*
+*.pem
+*.key
+kubeconfig
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node.js
+node_modules/
+
+# Logs
+*.log
+
+# IDE files
+.vscode/
